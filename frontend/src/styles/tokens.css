@@ -1,0 +1,53 @@
+:root {
+  /* --- Surface & ink --------------------------------------------------- */
+  --bg: #0b0f14;
+  --surface: #131922;
+  --surface-raised: #1a212c;
+  --surface-hover: #202836;
+  --border: #232b38;
+  --border-strong: #2e3948;
+
+  /* --- Text -------------------------------------------------------------- */
+  --text-primary: #eaf0f6;
+  --text-secondary: #a7b3c2;
+  --text-muted: #6b7686;
+
+  /* --- Signal accent (brand) - used for actions, links, focus, active nav */
+  --signal: #4fd1c5;
+  --signal-dim: #2e8f86;
+  --signal-bg: rgba(79, 209, 197, 0.12);
+
+  /* --- Semantic status - reserved for meaning, never decoration --------- */
+  --status-good: #3fb950;
+  --status-good-bg: rgba(63, 185, 80, 0.14);
+  --status-warn: #e3a008;
+  --status-warn-bg: rgba(227, 160, 8, 0.14);
+  --status-critical: #f85149;
+  --status-critical-bg: rgba(248, 81, 73, 0.14);
+  --status-info: #58a6ff;
+  --status-info-bg: rgba(88, 166, 255, 0.14);
+  --status-neutral: #8b98a5;
+  --status-neutral-bg: rgba(139, 152, 165, 0.14);
+
+  /* --- Typography --------------------------------------------------------- */
+  --font-display: "IBM Plex Mono", ui-monospace, "SF Mono", monospace;
+  --font-body: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", monospace;
+
+  /* --- Spacing scale ------------------------------------------------------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-panel: 0 1px 0 rgba(255, 255, 255, 0.02) inset, 0 8px 24px rgba(0, 0, 0, 0.35);
+
+  --sidebar-width: 232px;
+}

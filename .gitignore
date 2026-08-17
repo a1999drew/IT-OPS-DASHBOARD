@@ -1,0 +1,25 @@
+# --- Python / backend ---------------------------------------------------
+__pycache__/
+*.pyc
+*.db
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# --- Node / frontend ------------------------------------------------------
+node_modules/
+dist/
+test-results/
+playwright-report/
+.vite/
+
+# --- Env / secrets --------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# --- Editors / OS ----------------------------------------------------------
+.DS_Store
+.vscode/
+.idea/
